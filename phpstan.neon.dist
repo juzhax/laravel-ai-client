@@ -1,0 +1,8 @@
+parameters:
+    level: 8
+    paths:
+        - src
+    tmpDir: /tmp/laravel-ai-client-phpstan
+    treatPhpDocTypesAsCertain: false
+    parallel:
+        maximumNumberOfProcesses: 1
